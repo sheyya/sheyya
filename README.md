@@ -1,6 +1,6 @@
 # Hi, I'm Sheshan 👋
 
-**Senior Full-Stack Engineer** in Colombo, Sri Lanka (UTC+5:30) — I turn messy,
+**Senior Full-Stack Engineer** in Colombo, Sri Lanka (UTC+5:30). I turn messy,
 real-world requirements into reliable systems.
 
 Architecture → production: SaaS, EdTech, and FinTech platforms. 5+ years, 12+ products.
@@ -18,7 +18,7 @@ Architecture → production: SaaS, EdTech, and FinTech platforms. 5+ years, 12+ 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0b?style=flat&logo=postgresql&logoColor=14f1d9)
 ![AWS](https://img.shields.io/badge/AWS-0a0a0b?style=flat&logo=amazonwebservices&logoColor=14f1d9)
 
-> I choose tools by the product's constraints — team size, deployment model,
-> and how fast it needs to ship — not by what's trending.
+> I choose tools by the product's constraints, team size, deployment model,
+> and how fast it needs to ship. Not by what's trending.
 
 📄 **[Full portfolio, selected work & resume → sheshan.me](https://sheshan.me)**
